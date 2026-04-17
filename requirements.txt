@@ -1,0 +1,8 @@
+streamlit
+torch
+scikit-fuzzy
+pandas
+numpy
+plotly
+networkx
+scikit-learn
